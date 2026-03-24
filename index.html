@@ -1,0 +1,129 @@
+<!--*****************************************************************************************************************************
+*    Module                     : Amazon UI Clone                                                                               *
+*    Description                : Amazon-like user interface With navigation , Search , Product Listing and Footer Links        *
+*    Usage                      : Displays a shopping experience with product categories,deals and user account features        *
+*
+*********************************************************************************************************************************
+*                                Maintenance Log                                                                                *
+*    DATE           :22-05-2025                                                                                                 *
+*    DEVELOPER      : JENIFER                                                                                                   *
+*********************************************************************************************************************************
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAZON WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="Top">
+        <nav class="navbar">
+            <img src="../AMAZON/Assets/amozon_logo.png" alt="AMAZON LOGO">
+            <div id="userLocation">
+                <i class="fa-solid fa-location-dot"></i>
+                <div id="location">
+                    <p>Deliver</p>
+                    <p>Chennai</p>
+                </div>
+            </div>
+            <div id="search">
+                <select id="ourProduct">
+                    <option value="all">All</option>
+                    <option value="laptop">Laptop</option>
+                    <option value="mobiles">Mobiles</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" id="searchInput">
+                <div id="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <p>Sign In</p>
+            <p>Orders</p>
+            <i class="fa-solid fa-cart-shopping" style="color:white;" id="cart" ></i>
+        </nav>   
+    </header>
+    <nav id="secondary-nav">
+        <div id="menu">
+            <i class="fa-solid fa-bars" style="color: #fff;"></i>
+            <p>All</p>
+            <p>Todays Deals</p>
+            <p>Customer Service</p>
+            <p>Registry</p>
+            <p>Gift Cards</p>
+            <p>Sell</p>
+            <p>Shop deals in Electronics</p>
+        </div>
+    </nav>
+    <img src="Assets/banner.jpg" alt="Amazon Banner" id="primeDay">
+    <div id="shoppingItem">
+        <div class="product">
+            <p>Shop Trendy T-Shirts</p>
+            <img src="Assets/tshirt.png" alt="T-Shirts">
+            <p>shop now</p>
+        </div>
+        <div class="product">
+            <p>Shop Durable Bikes</p>
+            <img src="Assets/Bike.webp" alt="Bikes">
+            <p>shop now</p>
+        </div>
+        <div class="product">
+            <p>Shop The Clothes</p>
+            <img src="Assets/clothes.png" alt="Clothes">
+            <p>shop now</p>
+        </div>
+        <div class="product">
+            <p>Shop Protective Helmet</p>
+            <img src="Assets/helmet.png" alt="Helmet">
+            <p>shop now</p>
+        </div>
+    </div>
+    <div id="movingForward">
+        <a href="#Top">Back to Top</a>
+    </div>
+    <footer>
+         <div class="footerLinks">
+            <p>Get to Know Us</p>
+            <p>About us</p>
+            <p>Careers</p>
+            <p>Press Release</p>
+            <p>Amazon Science</p>
+         </div>
+        <div class="footerLinks">
+            <p>Connect with Us</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+            <p>Instagram</p>
+        </div>
+         <div class="footerLinks">
+            <p>Make money with Us</p>
+            <p>Sell on Amazon</p>
+            <p>Sell under Amazon Accelerator</p>
+            <p>Protect and Build Your Brand</p>
+            <p>Become an Affillate</p>
+            <p>Fullfillment by Amazon</p>
+            <p>Advertise your Products</p>
+            <p>Amazon Pay on Merchants</p>
+         </div>
+          <div class="footerLinks">
+            <p>Let Us Help You</p>
+            <p>Your Account</p>
+            <p>Return Center</p>
+            <p>100% Purchase Protection</p>
+            <p>Amazon App Download</p>
+            <p>Help</p>
+          </div>
+    </footer>
+     <footer class="foot">
+        <div class="foot1">
+            Disclaimer:This site is created solely for learning purupose by me to understand UI development. This is not a real site. I am not using this site for any commerical purpose.
+        </div>
+     </footer>
+</body>
+</html>
